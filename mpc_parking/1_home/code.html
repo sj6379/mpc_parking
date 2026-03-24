@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MPC Parking | Precision Concierge Excellence</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Manrope:wght@500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-bright": "#fbf9f8",
+              "inverse-surface": "#303030",
+              "outline-variant": "#bfc7d2",
+              "on-primary-fixed-variant": "#004a75",
+              "surface": "#fbf9f8",
+              "tertiary-fixed": "#e4e2e1",
+              "surface-container-highest": "#e4e2e1",
+              "secondary": "#855400",
+              "on-secondary": "#ffffff",
+              "inverse-on-surface": "#f3f0f0",
+              "inverse-primary": "#95ccff",
+              "primary-fixed": "#cde5ff",
+              "on-secondary-container": "#684100",
+              "on-surface": "#1b1c1c",
+              "on-secondary-fixed-variant": "#653e00",
+              "background": "#fbf9f8",
+              "surface-container-lowest": "#ffffff",
+              "on-tertiary-fixed": "#1b1c1c",
+              "secondary-fixed": "#ffddb7",
+              "tertiary-container": "#9a9999",
+              "surface-tint": "#00639a",
+              "error-container": "#ffdad6",
+              "primary-container": "#39a0ea",
+              "surface-dim": "#dcd9d9",
+              "on-error": "#ffffff",
+              "on-primary-fixed": "#001d32",
+              "tertiary": "#5f5e5e",
+              "outline": "#707882",
+              "on-background": "#1b1c1c",
+              "error": "#ba1a1a",
+              "on-error-container": "#93000a",
+              "on-tertiary": "#ffffff",
+              "tertiary-fixed-dim": "#c8c6c6",
+              "on-tertiary-fixed-variant": "#474747",
+              "surface-container-low": "#f5f3f3",
+              "secondary-fixed-dim": "#ffb95c",
+              "on-primary-container": "#003454",
+              "surface-variant": "#e4e2e1",
+              "on-secondary-fixed": "#2a1700",
+              "surface-container": "#f0eded",
+              "on-primary": "#ffffff",
+              "primary": "#00639a",
+              "on-surface-variant": "#3f4851",
+              "surface-container-high": "#eae8e7",
+              "secondary-container": "#ffa504",
+              "on-tertiary-container": "#313131",
+              "primary-fixed-dim": "#95ccff"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-nav {
+        background-color: rgba(251, 249, 248, 0.7);
+        backdrop-filter: blur(24px);
+      }
+      .editorial-gradient {
+        background: linear-gradient(135deg, #00639a 0%, #39a0ea 100%);
+      }
+      .asymmetric-offset {
+        transform: translateY(2rem);
+      }
+      .no-scrollbar::-webkit-scrollbar { display: none; }
+      .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 glass-nav border-none">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-xl font-bold tracking-tighter text-stone-900 font-headline">MPC Parking</div>
+<div class="hidden md:flex gap-8 items-center font-manrope tracking-tight font-medium text-sm">
+<a class="text-sky-700 font-bold border-b-2 border-sky-600 transition-all duration-300 cubic-bezier(0.4,0,0.2,1)" href="#">Home</a>
+<a class="text-stone-600 hover:text-sky-600 transition-all duration-300 cubic-bezier(0.4,0,0.2,1)" href="#">Technical</a>
+<a class="text-stone-600 hover:text-sky-600 transition-all duration-300 cubic-bezier(0.4,0,0.2,1)" href="#">Flexible</a>
+<a class="text-stone-600 hover:text-sky-600 transition-all duration-300 cubic-bezier(0.4,0,0.2,1)" href="#">Benefits</a>
+<a class="text-stone-600 hover:text-sky-600 transition-all duration-300 cubic-bezier(0.4,0,0.2,1)" href="#">Contact</a>
+</div>
+<button class="editorial-gradient text-white px-6 py-2.5 rounded-md text-sm font-medium hover:scale-95 transition-all duration-200">
+                Get Started
+            </button>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[921px] flex items-center px-8 max-w-7xl mx-auto overflow-hidden">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center w-full">
+<div class="lg:col-span-7 z-10">
+<h1 class="font-headline text-6xl md:text-8xl font-extrabold tracking-tighter leading-none text-on-surface mb-8">
+                        Modern<br/>Parking<br/><span class="text-primary italic font-medium">Concepts.</span>
+</h1>
+<p class="text-on-surface-variant text-lg md:text-xl max-w-md mb-10 leading-relaxed font-light">
+                        Redefining urban mobility through precision engineering and sustainable infrastructure for the cities of tomorrow.
+                    </p>
+<div class="flex gap-4">
+<button class="editorial-gradient text-white px-8 py-4 rounded-md text-base font-semibold transition-transform hover:scale-105 active:scale-95 shadow-lg shadow-primary/20">
+                            Explore More
+                        </button>
+<button class="flex items-center gap-2 px-8 py-4 text-primary font-semibold hover:bg-surface-container-low transition-colors rounded-md group">
+                            Our Portfolio
+                            <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="lg:col-span-5 relative h-full min-h-[500px]">
+<div class="absolute inset-0 bg-surface-container-high rounded-3xl overflow-hidden shadow-2xl">
+<img alt="Premium electric car in modern parking garage" class="w-full h-full object-cover grayscale-[0.2] hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfQaj218IcXuPwOlwBR0npo4I4yb7yKbMKwsPxxkJhLeTLnMXSuJiUUXDvb4qoN0HZbtopO_CHevDSZro7XtWIMLB-9aIhywg9JY886vEWqoWyouZO8AaAqyafXs4l3u01dq8C0_wQOf9aKPRRrUMW6MmKqLBbLFaxVo3VXfVMJ9m0F_Fbq5Xpp9yv29rTEmnzaVgT_JUJVxDIcKkoy_zCx-i0BS59-WnPishpTmiL9dzKAIH_Swmre0NB1gQXqad_qF_Fcdfi3JN7"/>
+</div>
+<div class="absolute -bottom-6 -left-6 bg-secondary-container p-8 rounded-xl shadow-xl z-20 hidden md:block">
+<div class="text-on-secondary-container font-headline text-4xl font-bold">100%</div>
+<div class="text-on-secondary-container text-xs uppercase tracking-widest font-bold">Renewable Energy</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Value Proposition -->
+<section class="py-32 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-end">
+<div>
+<span class="text-secondary font-bold tracking-[0.2em] uppercase text-xs mb-4 block">Sustainability First</span>
+<h2 class="font-headline text-4xl md:text-5xl font-bold leading-tight text-on-surface">
+                            Infrastructure built for<br/>the future-oriented city.
+                        </h2>
+</div>
+<div class="space-y-6">
+<p class="text-on-surface-variant text-lg leading-relaxed font-light">
+                            MPC Parking bridges the gap between traditional real estate and modern mobility. Our facilities aren't just spaces; they're high-efficiency hubs designed for seamless transition.
+                        </p>
+<div class="grid grid-cols-2 gap-8 pt-6">
+<div>
+<div class="text-primary font-bold text-3xl mb-1">4.2M+</div>
+<p class="text-xs uppercase tracking-wider text-on-surface-variant font-semibold">Annual Users</p>
+</div>
+<div>
+<div class="text-primary font-bold text-3xl mb-1">0.8s</div>
+<p class="text-xs uppercase tracking-wider text-on-surface-variant font-semibold">LPR Speed</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Service Bento Grid -->
+<section class="py-32 px-8 max-w-7xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Smart Space Management -->
+<div class="md:col-span-8 bg-surface-container-lowest p-10 rounded-xl relative overflow-hidden group border border-outline-variant/10">
+<div class="z-10 relative">
+<span class="material-symbols-outlined text-primary text-4xl mb-6">dynamic_feed</span>
+<h3 class="font-headline text-3xl font-bold mb-4">Smart Space Management</h3>
+<p class="text-on-surface-variant max-w-sm font-light">AI-driven backend processing providing real-time demand and capacity analysis for optimal performance.</p>
+</div>
+<div class="absolute top-0 right-0 w-1/2 h-full opacity-10 group-hover:opacity-20 transition-opacity">
+<img alt="Data visualization screen" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnZAt-XuVcLdm8qJ_JroGqi4wI6rviH5hhPVvwjkOoRTDOozMl6OVmyGZpuG_Ru_56_t4IKxWbFtgL7yVkepmzLv8xOCA9ws3hDjxkvxZliHTrdElYQWsRf6_4B5LpSfyjzXsXdk-nKnUZkGb63F0ZB2uL3fy_g76_l5QvsYKlY3VXqWkgs90qmZTNYCfz5-6IV28nRdBzVTwpwA98pD7MwIAF7lfvIta4TiizUVcXr1JGA0ULD22v5MToNviOngvU9mgHau3qzbnb"/>
+</div>
+</div>
+<!-- Sustainable Energy -->
+<div class="md:col-span-4 bg-primary text-white p-10 rounded-xl flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-white text-4xl mb-6" data-weight="fill">bolt</span>
+<h3 class="font-headline text-2xl font-bold mb-4">Sustainable Energy</h3>
+</div>
+<p class="text-primary-fixed font-light text-sm">100% renewable electricity powering our grid and integrated EV charging stations.</p>
+</div>
+<!-- Security Redefined -->
+<div class="md:col-span-4 bg-surface-container p-10 rounded-xl">
+<span class="material-symbols-outlined text-secondary text-4xl mb-6">shield</span>
+<h3 class="font-headline text-2xl font-bold mb-4">Security Redefined</h3>
+<p class="text-on-surface-variant font-light text-sm">24/7 intelligent monitoring coupled with state-of-the-art LED lighting systems.</p>
+</div>
+<!-- Digital Entry -->
+<div class="md:col-span-8 bg-surface-container-high p-10 rounded-xl flex flex-col md:flex-row gap-8 items-center">
+<div class="md:w-1/2">
+<span class="material-symbols-outlined text-primary text-4xl mb-6">camera_indoor</span>
+<h3 class="font-headline text-3xl font-bold mb-4">LPR &amp; Digital Entry</h3>
+<p class="text-on-surface-variant font-light">Instant license plate recognition for frictionless entry. No tickets, no delays.</p>
+</div>
+<div class="md:w-1/2 w-full h-48 rounded-lg overflow-hidden grayscale">
+<img alt="License plate camera" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaENftdQFzeN_E-szfXMBneEf-82ZsSVA5sJKX_dq6XjMGHUOBwxXD7lBPmbd_qSCd8sPOQYjFJh-prsr8QHh7iomgGamAwXlHP_rdLnJLCoxPWJGEmyCTQdtArqGIymMgUvP_eGa2ROhg5OxBbPVzF2iRAXVOl_5IkbWjhm-FHRiQ6dy-Jz4JYzSgG-sOPZZOO1CJCf2gxuNdm5g4tlIlDB2M2VZxwFrfQgSA9s9bTgxu-wGSSStYijSDWMyrvMCFQIUThUcxyw1D"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Locations -->
+<section class="py-32 px-8 max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+<div>
+<span class="text-secondary font-bold tracking-[0.2em] uppercase text-xs mb-4 block">Our Presence</span>
+<h2 class="font-headline text-4xl md:text-5xl font-bold">Strategic Locations</h2>
+</div>
+<div class="flex gap-4">
+<div class="px-6 py-3 bg-surface-container rounded-full text-sm font-medium">Germany</div>
+<div class="px-6 py-3 bg-surface-container rounded-full text-sm font-medium">Netherlands</div>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<div class="group cursor-pointer">
+<div class="h-80 bg-surface-dim rounded-xl mb-6 overflow-hidden relative">
+<img alt="Map view of Germany" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuATkbT9kAk85vxx5DmyilT4xcGoTgAF_KWTDPzBEheX-SRiy5Lm2DErdXpDyNWyOJnRhVrJK5z4xBFKPT6FdqHhJDfeM1bctq8e0_MLchjSDkwXrFNgQB_BtmBPtmokDc6Wj9G5wR-DVZtWs3HwgNSZZm17mDmlIHalk1brKeyuypRIG-g_h7kXbDB8nskP3pcbWVmw9-0UhVaX-r4cdpaeawO_sehm5BGOueH_lfVrCIXBjnoza2SvN0KN3Dy1Vbdx-pP1zv725uW4"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="bg-white text-on-surface px-4 py-2 rounded-full text-xs font-bold uppercase tracking-widest">View Map</span>
+</div>
+</div>
+<h4 class="font-headline text-xl font-bold mb-2 text-primary">Office Germany</h4>
+<p class="text-on-surface-variant font-light"><div class="space-y-3 mt-4 text-on-surface-variant font-light">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-stone-500 text-xl">location_on</span>
+<div class="leading-relaxed">
+<p class="font-medium">MPC Parking GmbH</p>
+<p>Stephanopeler Strasse 40</p>
+<p>D-58675 Hemer</p>
+<p>Deutschland</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-stone-500 text-xl">call</span>
+<a class="hover:text-primary transition-colors" href="tel:+492372966132">+49 (0) 2372 966 132</a>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-stone-500 text-xl">mail</span>
+<a class="text-primary hover:underline" href="mailto:info@mpcparking.eu">info@mpcparking.eu</a>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-stone-500 text-xl">cloud</span>
+<a class="text-primary hover:underline" href="https://www.mpcparking.eu" target="_blank">www.mpcparking.eu</a>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-stone-500 text-xl">brand_awareness</span>
+<a class="text-primary hover:underline" href="#">@mpcparking</a>
+</div>
+</div></p>
+</div>
+<div class="group cursor-pointer">
+<div class="h-80 bg-surface-dim rounded-xl mb-6 overflow-hidden relative">
+<img alt="Map view of Netherlands" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMSJz_DTL2Izanhy5qYAeOqSB6pKfYCVo1nwmafmFYqEMdwTDGLgw8cCHzPEOvxE5xGBjvV1qeqAxK5URGSRANTnAVU6X_7Ti4X8mUvhVl9ojAym6yt_XCM6vST6RZZT-yG7QC6Z1KVW6qfP_lxnyPUzIIABeA3JN-iyt0TfSi36FE-6udjeUQ_Jhx5tCduaRN4MGEVaM75IDoEhkn52auWnY2Jy29rTOnf0uVJkCZ41pShJs4vwOfqX8NpM3SY9xh8vNS5tkcNi7n"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="bg-white text-on-surface px-4 py-2 rounded-full text-xs font-bold uppercase tracking-widest">View Map</span>
+</div>
+</div>
+<h4 class="font-headline text-xl font-bold mb-2 text-primary">Office Netherlands</h4>
+<p class="text-on-surface-variant font-light"><div class="space-y-3 mt-4 text-on-surface-variant font-light">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-stone-500 text-xl">location_on</span>
+<div class="leading-relaxed">
+<p>Achthovenerweg 17d</p>
+<p>2351AX Leiderdorp</p>
+<p>Nederland</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-stone-500 text-xl">call</span>
+<a class="hover:text-primary transition-colors" href="tel:+310715312516">+31 (0)715 312 516</a>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-stone-500 text-xl">mail</span>
+<a class="text-primary hover:underline" href="mailto:info@mpcparking.eu">info@mpcparking.eu</a>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-stone-500 text-xl">cloud</span>
+<a class="text-primary hover:underline" href="https://www.mpcparking.eu" target="_blank">www.mpcparking.eu</a>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-stone-500 text-xl">brand_awareness</span>
+<a class="text-primary hover:underline" href="#">@mpcparking</a>
+</div>
+</div></p>
+</div>
+</div>
+</section>
+<!-- Contact/Inquiry -->
+<section class="py-32 bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-20">
+<div>
+<h2 class="font-headline text-4xl md:text-5xl font-bold mb-8">Let's discuss your facility.</h2>
+<p class="text-on-surface-variant text-lg mb-12 font-light">Whether you're a property owner, city planner, or corporate fleet manager, we have the precision solution you need.</p>
+<div class="space-y-8">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary">mail</span>
+<div>
+<div class="font-bold">Email us</div>
+<div class="text-on-surface-variant">inquiry@mpcparking.eu</div>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary">call</span>
+<div>
+<div class="font-bold">Call our experts</div>
+<div class="text-on-surface-variant">+49 (0) 2372 555-0</div>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-surface p-8 md:p-12 rounded-2xl shadow-2xl shadow-on-surface/5">
+<form action="#" class="space-y-6">
+<div class="grid grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-widest text-on-surface-variant">Full Name</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant/30 focus:ring-0 focus:border-primary px-0 py-2 transition-all" placeholder="Enter name" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-widest text-on-surface-variant">Company</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant/30 focus:ring-0 focus:border-primary px-0 py-2 transition-all" placeholder="Enter company" type="text"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-widest text-on-surface-variant">Email Address</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant/30 focus:ring-0 focus:border-primary px-0 py-2 transition-all" placeholder="email@company.com" type="email"/>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-widest text-on-surface-variant">Your Inquiry</label>
+<textarea class="w-full bg-transparent border-0 border-b border-outline-variant/30 focus:ring-0 focus:border-primary px-0 py-2 transition-all resize-none" placeholder="How can we assist you?" rows="4"></textarea>
+</div>
+<button class="w-full editorial-gradient text-white py-4 rounded-md font-bold text-sm tracking-widest uppercase hover:shadow-xl hover:shadow-primary/20 transition-all" type="submit">
+                                Send Inquiry
+                            </button>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-stone-200/15 bg-stone-50">
+<div class="flex flex-col md:flex-row justify-between items-center px-8 py-12 max-w-7xl mx-auto gap-4">
+<div class="flex flex-col gap-2">
+<div class="text-lg font-bold text-stone-900 font-headline tracking-tighter">MPC Parking</div>
+<p class="font-inter text-xs tracking-wide text-stone-500">© 2024 MPC Parking. Precision Concierge Excellence.</p>
+</div>
+<div class="flex gap-8 items-center">
+<a class="font-inter text-xs tracking-wide text-stone-500 hover:text-sky-600 underline-offset-4 hover:underline transition-opacity" href="#">Privacy Policy</a>
+<a class="font-inter text-xs tracking-wide text-stone-500 hover:text-sky-600 underline-offset-4 hover:underline transition-opacity" href="#">Terms of Service</a>
+<a class="font-inter text-xs tracking-wide text-stone-500 hover:text-sky-600 underline-offset-4 hover:underline transition-opacity" href="#">Cookie Settings</a>
+</div>
+</div>
+</footer>
+</body></html>
